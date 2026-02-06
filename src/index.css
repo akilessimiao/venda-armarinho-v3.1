@@ -1,0 +1,34 @@
+/* src/index.css – ÚNICO arquivo de Tailwind global */
+@import "tailwindcss";
+
+:root {
+  --primary: #3498db;
+  --success: #2ecc71;
+  --danger: #e74c3c;
+  --warning: #f39c12;
+  --dark: #2c3e50;
+  --light: #ecf0f1;
+  --backup: #9b59b6;
+  --whatsapp: #25D366;
+  --barcode: #9b59b6;
+  --stock-low: #e74c3c;
+  --stock-medium: #f39c12;
+  --stock-high: #2ecc71;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f5f7fa;
+  color: #333;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Se quiser manter classes antigas do seu HTML original, pode colar aqui */
+/* .header { ... } etc. */
